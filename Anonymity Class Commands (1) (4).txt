@@ -1,0 +1,47 @@
+sudo apt update
+sudo apt install tor proxychains4
+sudo nano /etc/proxychains4.conf (to check/edit the configuration file)
+sudo service tor start (to start the tor service)
+proxychains4 <web browser>
+
+sudo service tor status
+sudo service tor start
+
+sudo systemctl enable tor.service
+sudo systemctl start tor.service
+
+To restart tor: sudo service tor restart 
+
+To install tor browser: sudo apt install tor torbrowser-launcher
+			torbrowser-launcher
+			connect to tor browser
+
+
+TOR: The Onion Router
+www.tor-project.com
+ip: 127.0.0.1:9050
+
+
+PROXYCHAINS:
+
+sudo apt install tor proxychains4
+sudo nano /etc/proxychains4.conf
+
+MACCHANGER
+
+sudo apt install macchanger
+(Before you run the tool, turn off the interface using the command: sudo ifconfig <interface name> down
+sudo macchanger -r <interface name> (to change the mac address to a random address)
+sudo macchanger -m <mac address> <interface name> (to change to a specific mac address)
+sudo ifconfig <interface name> up (to turn on the interface)
+sudo macchanger -p <interface name> (to change to your original mac address)
+
+sudo apt install macchanger
+
+To turn off your interface:
+sudo ifconfig [interface name] down
+
+To turn on your interface:
+sudo ifconfig [interface name] up
+
+
